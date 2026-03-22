@@ -152,6 +152,12 @@ function doLogout() {
   navigateTo('home');
 }
 
+// ---- Notification Dismiss ----
+function dismissNotif() {
+  document.getElementById('notifBar').classList.add('notification-bar--hidden');
+  document.body.classList.add('notif-hidden');
+}
+
 // ---- Scroll Animations ----
 function initRevealAnimations() {
   const obs = new IntersectionObserver((entries) => {
