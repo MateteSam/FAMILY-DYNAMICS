@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Dynamics Institute — Love Trained Into a Home</title>
+  <meta name="description" content="Family Dynamics Institute is a training home for couples, families, and faith communities who desire relationships that are healthy, honourable, and lasting.">
+  <meta name="keywords" content="Family Dynamics, Marriage Fitness, Premarital School, Pastor Rudzani, FDI, marriage counselling, family training">
+  <meta property="og:title" content="Family Dynamics Institute">
+  <meta property="og:description" content="Love is a beautiful beginning. Wisdom is what helps it endure.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23d4a853'/><text x='50%25' y='58%25' dominant-baseline='middle' text-anchor='middle' fill='%230a1628' font-family='serif' font-weight='700' font-size='18'>FD</text></svg>">
+</head>
+<body>
+
+  <!-- Notification Bar -->
+  <div class="notification-bar" id="notifBar">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+    <strong>Enrolments now open</strong> — Marriage Fitness: Premarital School cohort starting soon.
+    <a href="#programmes" onclick="navigateTo('programmes')">Learn more →</a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav nav--scrolled" id="mainNav">
+    <div class="nav__inner">
+      <div class="nav__logo" onclick="navigateTo('home')">
+        <div class="nav__logo-icon">FD</div>
+        <div class="nav__logo-text">Family <span>Dynamics</span></div>
+      </div>
+
+      <div class="nav__links" id="navLinks">
+        <a class="nav__link" href="#home" onclick="navigateTo('home')">Home</a>
+        <a class="nav__link" href="#about" onclick="navigateTo('about')">About</a>
+        <a class="nav__link" href="#programmes" onclick="navigateTo('programmes')">Programmes</a>
+        <a class="nav__link" href="#calendar" onclick="navigateTo('calendar')">Calendar</a>
+        <a class="nav__link" href="#resources" onclick="navigateTo('resources')">Resources</a>
+        <a class="nav__link" href="#verify" onclick="navigateTo('verify')">Verify</a>
+        <a class="nav__link" href="#contact" onclick="navigateTo('contact')">Contact</a>
+        <a class="nav__link nav__link--cta" href="#" onclick="openModal('login')" id="navAuthBtn">Sign In</a>
+        <a class="nav__link nav__link--campus" href="#dashboard" onclick="navigateTo('dashboard')" id="navCampusBtn" style="display:none;">My Campus</a>
+      </div>
+
+      <div class="nav__hamburger" id="hamburger" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main id="app"></main>
+
+  <!-- Auth Modal -->
+  <div class="modal-overlay" id="authModal">
+    <div class="modal">
+      <button class="modal__close" onclick="closeModal('authModal')">&times;</button>
+      <div id="authModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="mainFooter">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-name">Family <span>Dynamics</span> Institute</div>
+          <p class="footer__brand-desc">A training home for couples, families, and faith communities who desire relationships that are healthy, honourable, and lasting.</p>
+        </div>
+        <div>
+          <div class="footer__col-title">Institute</div>
+          <a class="footer__link" onclick="navigateTo('about')">About FDI</a>
+          <a class="footer__link" onclick="navigateTo('programmes')">Programmes</a>
+          <a class="footer__link" onclick="navigateTo('calendar')">Cohort Calendar</a>
+          <a class="footer__link" onclick="navigateTo('resources')">Resources</a>
+        </div>
+        <div>
+          <div class="footer__col-title">Support</div>
+          <a class="footer__link" onclick="navigateTo('contact')">Contact Us</a>
+          <a class="footer__link" onclick="navigateTo('verify')">Verify Certificate</a>
+          <a class="footer__link" onclick="navigateTo('contact')">FAQ</a>
+        </div>
+        <div>
+          <div class="footer__col-title">Connect</div>
+          <a class="footer__link" href="#">Facebook</a>
+          <a class="footer__link" href="#">Instagram</a>
+          <a class="footer__link" href="#">YouTube</a>
+          <a class="footer__link" href="mailto:info@familydynamics.co.za">Email</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Family Dynamics Institute. All rights reserved.</span>
+        <span>Built with ❤ by <a href="https://www.wcccs.io" target="_blank">WCCCS</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
